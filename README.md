@@ -13,11 +13,14 @@ A personal assistant I use through a Streamlit chat app. It is backed by an n8n 
 - 🧠 Conversation memory in Postgres (Supabase)
 
 ## Architecture
+
+![n8n workflow](images/workflow.png)
 ```
 Streamlit -> n8n Webhook -> router AI Agent -> calendar / email / expense / notes agents + search tool
                                   |
                             Postgres chat memory
 ```
+
 The router never does the work itself. It picks a specialist, passes full details, and combines the answers. Emails and deletions follow an approval handshake: the specialist returns a draft, the router shows it and waits for the user's next "yes", and only then calls the specialist again to act.
 
 ## Evaluation
