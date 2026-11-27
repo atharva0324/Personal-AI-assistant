@@ -24,7 +24,7 @@ import streamlit as st
 # ─────────────────────────────────────────────────────────────────────────────
 USER_NAME = "Atharva"
 DEFAULT_WEBHOOK_URL = (
-    "https://taatu.app.n8n.cloud/webhook/0bae0c7a-ccb2-45d8-b6fc-34fc59a65ffe"
+    "https://YOUR-N8N-INSTANCE.app.n8n.cloud/webhook/YOUR-WEBHOOK-ID"
 )
 # Override without touching code:  export N8N_WEBHOOK_URL="https://.../webhook/..."
 WEBHOOK_URL = os.getenv("N8N_WEBHOOK_URL", DEFAULT_WEBHOOK_URL)
